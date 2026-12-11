@@ -1,0 +1,5 @@
+[submodule "ext/mpc-c"]
+	path = ext/mpc-c
+	url = https://github.com/umn-ece-sartorilabs/MPC-C.git
+	branch = master
+	shallow = true
